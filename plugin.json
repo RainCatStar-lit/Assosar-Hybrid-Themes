@@ -1,0 +1,8 @@
+{
+  "schema": "assosar.plugin/1",
+  "id": "flour-paper",
+  "kind": "theme",
+  "name": "Flour · Paper",
+  "version": "1.0.0",
+  "description": "Flour 的 Paper 暖色桌面适配：纸面、圆角、轻磨砂与方向过渡。"
+}

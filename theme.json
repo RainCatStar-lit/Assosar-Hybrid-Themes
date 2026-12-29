@@ -1,0 +1,32 @@
+{
+  "schema": "assosar.theme/1",
+  "tokens": {
+    "colorScheme": "light",
+    "background": "#faf7f2",
+    "surface": "#fffdf9",
+    "surfaceRaised": "#f7f2ea",
+    "text": "#2a2520",
+    "muted": "#70665a",
+    "border": "#e7dfd1",
+    "accent": "#0065d9",
+    "accentHover": "#0557b6",
+    "accentText": "#ffffff",
+    "titlebar": "#f2ece3",
+    "sidebar": "#f2ece3",
+    "focus": "#0065d1",
+    "danger": "#a12639",
+    "overlayTint": "#514539",
+    "radiusControl": 11,
+    "radiusPanel": 21,
+    "radiusPill": 999,
+    "spacing": 18,
+    "backgroundOpacity": 0.82,
+    "motionMs": 280
+  },
+  "layout": {
+    "panelStyle": "frosted",
+    "clock": "bottom-right",
+    "contentWidth": "reading",
+    "loginPlacement": "center"
+  }
+}
